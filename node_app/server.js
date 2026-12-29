@@ -13,6 +13,10 @@ app.get("/users", (req, res) => {
   });
 });
 
+app.get("/new-feature", (req, res) => {
+  res.send("This is a new feature implemented by a contributor!!");
+});
+
 app.listen(3000, () => {
   console.log("Application running on port 3000");
 });
